@@ -1,0 +1,37 @@
+flask
+speechrecognition
+pyaudio
+
+
+## 🚀 Features
+- Extract tasks from meeting notes
+- Duplicate removal
+- File upload support
+- Task completion tracking
+- Summary dashboard
+
+## ▶️ How to Run
+
+```bash
+pip install -r requirements.txt
+python app.py
+
+
+---
+
+## 5️⃣ Add Demo Video (🔥 BEST)
+
+👉 README la:
+
+```md
+## 🎥 Demo Video
+[Watch here](your_video_link)
+
+
+
+smart-ai-task-manager/
+ ├── app.py
+ ├── requirements.txt
+ ├── README.md
+ ├── LICENSE
+ ├── screenshots/
