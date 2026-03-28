@@ -1,0 +1,268 @@
+[
+  {
+    "task": "Meeting: Enterprise Weekly Operations & Product Sync",
+    "owner": "Unassigned",
+    "deadline": "2026-03-31",
+    "priority": "Medium",
+    "completed": true
+  },
+  {
+    "task": "- Please send budget update before 2026-03-30",
+    "owner": "Meena",
+    "deadline": "2026-03-31",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Need to follow up with vendor regarding shipment delay next week",
+    "owner": "Karthik",
+    "deadline": "2026-04-04",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Urgent: Fix payment gateway failure by today",
+    "owner": "Kumar",
+    "deadline": "2026-03-31",
+    "priority": "High",
+    "completed": true
+  },
+  {
+    "task": "- Complete UI redesign draft before 2026-04-02",
+    "owner": "Divya",
+    "deadline": "2026-03-31",
+    "priority": "Medium",
+    "completed": true
+  },
+  {
+    "task": "- Send onboarding documents to new employees by tomorrow",
+    "owner": "HR",
+    "deadline": "2026-03-29",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Follow up with marketing team for campaign performance next week",
+    "owner": "Anu",
+    "deadline": "2026-04-04",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Prepare quarterly sales report before 2026-03-31",
+    "owner": "Ravi",
+    "deadline": "2026-03-31",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Update product roadmap by next week",
+    "owner": "Manager",
+    "deadline": "2026-04-04",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Schedule demo call with client before 2026-03-29",
+    "owner": "Sales",
+    "deadline": "2026-03-31",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Urgent: Resolve server downtime issue by today",
+    "owner": "TechTeam",
+    "deadline": "2026-03-31",
+    "priority": "High",
+    "completed": false
+  },
+  {
+    "task": "- Prepare training materials for interns by 2026-04-05",
+    "owner": "Trainer",
+    "deadline": "2026-03-31",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Send invoice to client before 2026-03-30",
+    "owner": "Finance",
+    "deadline": "2026-03-31",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Follow up with logistics team for delivery delay next week",
+    "owner": "Logistics",
+    "deadline": "2026-04-04",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Complete database optimization before 2026-04-03",
+    "owner": "Backend",
+    "deadline": "2026-03-31",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Finalize hiring plan for Q2 next week",
+    "owner": "HR",
+    "deadline": "2026-04-04",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Prepare board meeting presentation before 2026-04-01",
+    "owner": "CEO",
+    "deadline": "2026-03-31",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Urgent: Fix security vulnerability by today",
+    "owner": "Security",
+    "deadline": "2026-03-31",
+    "priority": "High",
+    "completed": false
+  },
+  {
+    "task": "- Update technical documentation before 2026-04-04",
+    "owner": "Writer",
+    "deadline": "2026-03-31",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Follow up with support team for unresolved tickets next week",
+    "owner": "Support",
+    "deadline": "2026-04-04",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Prepare analytics dashboard before 2026-04-06",
+    "owner": "DataTeam",
+    "deadline": "2026-03-31",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Conduct code review for new feature by tomorrow",
+    "owner": "Lead",
+    "deadline": "2026-03-29",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Complete API integration before 2026-04-07",
+    "owner": "DevTeam",
+    "deadline": "2026-03-31",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Schedule performance testing next week",
+    "owner": "QA",
+    "deadline": "2026-04-04",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Prepare marketing content for product launch before 2026-04-02",
+    "owner": "Marketing",
+    "deadline": "2026-03-31",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Follow up with partners for contract renewal next week",
+    "owner": "Business",
+    "deadline": "2026-04-04",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Update pricing strategy document before 2026-04-05",
+    "owner": "Finance",
+    "deadline": "2026-03-31",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Conduct security audit before 2026-04-08",
+    "owner": "Security",
+    "deadline": "2026-03-31",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Prepare customer feedback report before 2026-04-03",
+    "owner": "Support",
+    "deadline": "2026-03-31",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Organize internal training session next week",
+    "owner": "HR",
+    "deadline": "2026-04-04",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "Discussion Points:",
+    "owner": "Unassigned",
+    "deadline": "2026-03-31",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Discussed long-term AI integration strategy across products",
+    "owner": "Unassigned",
+    "deadline": "2026-03-31",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Reviewed customer churn trends and retention strategies",
+    "owner": "Unassigned",
+    "deadline": "2026-03-31",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Brainstormed automation opportunities in internal workflows",
+    "owner": "Unassigned",
+    "deadline": "2026-03-31",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Evaluated performance issues in current system architecture",
+    "owner": "Unassigned",
+    "deadline": "2026-03-31",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Talked about scaling infrastructure for upcoming release",
+    "owner": "Unassigned",
+    "deadline": "2026-03-31",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Reviewed feedback from enterprise clients",
+    "owner": "Unassigned",
+    "deadline": "2026-03-31",
+    "priority": "Medium",
+    "completed": false
+  },
+  {
+    "task": "- Discussed improvements in onboarding experience",
+    "owner": "Unassigned",
+    "deadline": "2026-03-31",
+    "priority": "Medium",
+    "completed": false
+  }
+]
